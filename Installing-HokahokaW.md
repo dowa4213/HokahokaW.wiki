@@ -27,4 +27,4 @@ You can check that installation was successful by opening a new notebook, typing
 
 # Using HokahokaW
 
-Always start your notebooks with an evaluation of ```<<HokahokaW` ```, which will load the HokahokaW functions for use. (This is done automatically for some packages which use HokahokaW, for example, [NounouW](https://github.com/ktakagaki/NounouW)
+Always start your notebooks with an evaluation of ```<<HokahokaW` ```, which will load the HokahokaW functions for use. (This is done automatically for some packages which use HokahokaW, for example, [NounouW](https://github.com/ktakagaki/NounouW) )
