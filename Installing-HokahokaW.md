@@ -11,34 +11,20 @@ Download the HokahokaW application from github, using one of the following metho
 
 2. (For users who will program, and may file a pull request a some point) Clone the repository (as described above in 1.), but switch to the ```dev``` branch after cloning. The ```dev``` branch contains metafiles and documentation sources which are necessary for development. This ```dev``` branch is deployed periodically to the ```master``` branch using [Wolfram Workbench](https://www.wolfram.com/products/workbench/).
 
-___## Place packages on Mathematica path___
-Once you clone the above packages, you need to place them on the Mathematica system path, so that they can be accessed by the Mathematica kernel. For this, you will edit [one of the ```init.m``` files](http://reference.wolfram.com/language/ref/file/init.m.html), as you did in the first section for the JVM.    
+# Install package
 
-`````Mathematica
-AppendTo[$Path,"C:\\prog\\_w\\HokahokaW"];
-AppendTo[$Path,"C:\\prog\\_w\\NounouW"];
-AppendTo[$Path,"C:\\prog\\_w\\FFmpeg"];
-`````
-These directories should point to the Git root directory as follows:
-(note the backslash escape character ```"\\"```. The package file ```NounouW.m``` will, in this case, be found by Mathematica in the location: ```C:\prog\_w\NounouW\NounouW\NounouW.m```).
+Choose File-Install to install the application and register it in the documentation center.
 
-![](images/NounouWInstallationDirectory.png)
+![](images/InstallMenuCommand.png)
 
-## Check installation
-You can check that installation was successful by opening a new notebook and evaluating the following:
+This command simply copies the application into the standard application directory (```FileNameJoin[{$UserBaseDirectory, "Applications"}]```, which on Windows will be something like ```C:\Users\ktakagaki\AppData\Roaming\Mathematica\Applications```), before registering the application in the Documentation Center. Since it is mainly just a copying to an internal directory, this process will need to be repeated each time the application is updated or a new version is pulled from Github.
 
-![](images/TestNounouWInstallation.png)
+# Check installation
 
+You can check that installation was successful by opening a new notebook, typing "hokahokaw" (note that the Documentation Center can search case insensitively), clicking on this word, and pressing the ```F1``` key. This should give the a help screen like the following:
 
-You can check the installation by running the standard ```toString``` function off of the ```NounouW``` accessor static object, which is loaded as ```NN```:
-`````Mathematica
-In[2]:= NN`toString[]
+![](images/HokahokaWHelpScreen.png)
 
-Out[2]= "Welcome to nounou, a Scala/Java adapter for neurophysiological data.
-Last GIT info from file resource: NNGit.gson.txt
-  + current HEAD is: 1a58c41332bd336e036338dfedc8b6c19c080f3e
-  + current branch is: master
-  + remote names are: https://github.com/ktakagaki/nounou.git, 
-https://github.com/slentzen/nounou.git, 
-https://github.com/dowa4213/nounou.git"
-`````
+# Using HokahokaW
+
+Always start your notebooks with an evaluation of ```<<HokahokaW````, which will load the HokahokaW functions for use.
