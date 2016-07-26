@@ -7,9 +7,9 @@ For basic functionality, all that is needed are these *.m/*.wl files. For docume
 
 Download the HokahokaW application from github, using one of the following methods: 
 
-1. (For end users who will not program) Clone the git repository (clone address [https://github.com/ktakagaki/HokahokaW.git](https://github.com/ktakagaki/HokahokaW.git) ), using ```git clone``` or a graphical interface. The ```master``` branch, which will show by default, is the deployment version. This is not the most cutting-edge version, but is packaged with the minimum necessary files/documentation for the application to function.
+1. (For end users who will not make changes to the application) Clone the git repository (clone address [https://github.com/ktakagaki/HokahokaW.git](https://github.com/ktakagaki/HokahokaW.git) ), using ```git clone``` or a graphical interface. The ```master``` branch, which will show by default, is the deployment version. This is not the most cutting-edge version, but is packaged with the minimum necessary files/documentation for the application to function.
 
-2. (For users who will program, and may file a pull request a some point) Clone the repository (as described above in 1.), but switch to the ```dev``` branch after cloning. The ```dev``` branch contains metafiles and documentation sources which are necessary for development. This ```dev``` branch is deployed periodically to the ```master``` branch using [Wolfram Workbench](https://www.wolfram.com/products/workbench/).
+2. (For users who will make changes to the application, and may file a pull request a some point) Clone the repository (as described above in 1.), but switch to the ```dev``` branch after cloning. The ```dev``` branch contains metafiles and documentation sources which are necessary for development. This ```dev``` branch is deployed periodically to the ```master``` branch using [Wolfram Workbench](https://www.wolfram.com/products/workbench/).
 
 # Install package
 
