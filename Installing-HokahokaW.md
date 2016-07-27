@@ -17,6 +17,10 @@ Choose File-Install to install the application and register it in the documentat
 
 ![](images/InstallMenuCommand.png)
 
+The following dialog should appear. Choose "Application" for type of item, and select the source as the directory from the dropdown. Be sure to choose the internal HokahokaW directory, which is nested in the git root directory. This is important because Mathematica will try to find either ```HokahokaW.m``` or ```HokahokaW/Kernel/init.m``` within its path.
+
+![](images/InstallWindow HokahokaW.PNG)
+
 This command simply copies the application into the standard application directory (```FileNameJoin[{$UserBaseDirectory, "Applications"}]```, which on Windows will be something like ```C:\Users\ktakagaki\AppData\Roaming\Mathematica\Applications```), before registering the application in the Documentation Center. Since it is mainly just a copying to an internal directory, this process will need to be repeated each time the application is updated or a new version is pulled from Github.
 
 # Check installation
